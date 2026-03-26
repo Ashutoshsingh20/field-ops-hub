@@ -1,0 +1,28 @@
+{
+  "name": "field-ops-hub",
+  "version": "1.0.0",
+  "description": "Full-stack field service operations management platform",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "node server/index.js",
+    "client": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["field-service", "operations", "saas", "scheduling", "inventory"],
+  "author": "Ashutosh Singh",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "better-sqlite3": "^9.4.0",
+    "nanoid": "^5.0.4",
+    "date-fns": "^3.3.1"
+  },
+  "devDependencies": {
+    "vite": "^5.1.4",
+    "concurrently": "^8.2.2"
+  }
+}
